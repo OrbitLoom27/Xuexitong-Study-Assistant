@@ -1,0 +1,9 @@
+.env
+.env.*
+*.local.*
+*.log
+*.zip
+*.pem
+*.key
+*已配置*.user.js
+node_modules/
